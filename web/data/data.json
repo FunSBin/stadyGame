@@ -1,0 +1,682 @@
+{
+  "version": "1.1",
+  "settings": {
+    "bgmVolume": 0.15,
+    "bgmDuckVolume": 0.08,
+    "autoAimRadius": 350,
+    "hanziMasteryThreshold": 2,
+    "tts": {
+      "voice": "zh-CN-XiaoyiNeural",
+      "rate": "-10%"
+    }
+  },
+  "bgm": [],
+  "voice": {
+    "welcome": {
+      "tts": "欢迎来到游乐园！点一点，选一个好玩的吧！",
+      "audio": "audio/voice/welcome.mp3"
+    },
+    "enter_math": {
+      "tts": "出发去滚球吃果果咯！",
+      "audio": "audio/voice/enter_math.mp3"
+    },
+    "enter_pinyin": {
+      "tts": "出发去开小赛车咯！",
+      "audio": "audio/voice/enter_pinyin.mp3"
+    },
+    "enter_hanzi": {
+      "tts": "出发去打泡泡咯！",
+      "audio": "audio/voice/enter_hanzi.mp3"
+    },
+    "back_home": {
+      "tts": "回到游乐园啦！",
+      "audio": "audio/voice/back_home.mp3"
+    },
+    "praise_1": {
+      "tts": "太棒啦！",
+      "audio": "audio/voice/praise_1.mp3"
+    },
+    "praise_2": {
+      "tts": "你真厉害！",
+      "audio": "audio/voice/praise_2.mp3"
+    },
+    "praise_3": {
+      "tts": "答对啦！",
+      "audio": "audio/voice/praise_3.mp3"
+    },
+    "praise_4": {
+      "tts": "好极了！",
+      "audio": "audio/voice/praise_4.mp3"
+    },
+    "try_1": {
+      "tts": "没关系，再找一找！",
+      "audio": "audio/voice/try_1.mp3"
+    },
+    "try_2": {
+      "tts": "差一点点，再试试！",
+      "audio": "audio/voice/try_2.mp3"
+    },
+    "star": {
+      "tts": "得到一颗小星星！",
+      "audio": "audio/voice/star.mp3"
+    },
+    "bounce": {
+      "tts": "哎哟，弹开啦！",
+      "audio": "audio/voice/bounce.mp3"
+    },
+    "math_full": {
+      "tts": "吃饱啦！",
+      "audio": "audio/voice/math_full.mp3"
+    },
+    "math_bigger": {
+      "tts": "撞开数字更大的大门！",
+      "audio": "audio/voice/math_bigger.mp3"
+    },
+    "math_bigger_hint": {
+      "tts": "看，发光的大门更大哦！",
+      "audio": "audio/voice/math_bigger_hint.mp3"
+    },
+    "car_rainbow": {
+      "tts": "彩虹加速，冲呀！",
+      "audio": "audio/voice/car_rainbow.mp3"
+    },
+    "car_tone_intro": {
+      "tts": "小车要爬坡啦，跟着一起唱！",
+      "audio": "audio/voice/car_tone_intro.mp3"
+    }
+  },
+  "math": {
+    "numbers": [
+      {
+        "num": 1,
+        "itemEmoji": "🍓",
+        "itemName": "草莓",
+        "measure": "颗",
+        "tts": "一",
+        "audio": "audio/math/1.mp3",
+        "prompt": {
+          "tts": "帮小球吃掉一颗草莓！",
+          "audio": "audio/math/eat_1.mp3"
+        }
+      },
+      {
+        "num": 2,
+        "itemEmoji": "🍎",
+        "itemName": "苹果",
+        "measure": "个",
+        "tts": "二",
+        "audio": "audio/math/2.mp3",
+        "prompt": {
+          "tts": "帮小球吃掉两个苹果！",
+          "audio": "audio/math/eat_2.mp3"
+        }
+      },
+      {
+        "num": 3,
+        "itemEmoji": "🍌",
+        "itemName": "香蕉",
+        "measure": "根",
+        "tts": "三",
+        "audio": "audio/math/3.mp3",
+        "prompt": {
+          "tts": "帮小球吃掉三根香蕉！",
+          "audio": "audio/math/eat_3.mp3"
+        }
+      },
+      {
+        "num": 4,
+        "itemEmoji": "🍊",
+        "itemName": "橘子",
+        "measure": "个",
+        "tts": "四",
+        "audio": "audio/math/4.mp3",
+        "prompt": {
+          "tts": "帮小球吃掉四个橘子！",
+          "audio": "audio/math/eat_4.mp3"
+        }
+      },
+      {
+        "num": 5,
+        "itemEmoji": "🍉",
+        "itemName": "西瓜",
+        "measure": "个",
+        "tts": "五",
+        "audio": "audio/math/5.mp3",
+        "prompt": {
+          "tts": "帮小球吃掉五个西瓜！",
+          "audio": "audio/math/eat_5.mp3"
+        }
+      },
+      {
+        "num": 6,
+        "itemEmoji": "🍇",
+        "itemName": "葡萄",
+        "measure": "串",
+        "tts": "六",
+        "audio": "audio/math/6.mp3",
+        "prompt": {
+          "tts": "帮小球吃掉六串葡萄！",
+          "audio": "audio/math/eat_6.mp3"
+        }
+      },
+      {
+        "num": 7,
+        "itemEmoji": "🍑",
+        "itemName": "桃子",
+        "measure": "个",
+        "tts": "七",
+        "audio": "audio/math/7.mp3",
+        "prompt": {
+          "tts": "帮小球吃掉七个桃子！",
+          "audio": "audio/math/eat_7.mp3"
+        }
+      },
+      {
+        "num": 8,
+        "itemEmoji": "🍍",
+        "itemName": "菠萝",
+        "measure": "个",
+        "tts": "八",
+        "audio": "audio/math/8.mp3",
+        "prompt": {
+          "tts": "帮小球吃掉八个菠萝！",
+          "audio": "audio/math/eat_8.mp3"
+        }
+      },
+      {
+        "num": 9,
+        "itemEmoji": "🍒",
+        "itemName": "樱桃",
+        "measure": "颗",
+        "tts": "九",
+        "audio": "audio/math/9.mp3",
+        "prompt": {
+          "tts": "帮小球吃掉九颗樱桃！",
+          "audio": "audio/math/eat_9.mp3"
+        }
+      }
+    ]
+  },
+  "pinyin": [
+    {
+      "id": "a",
+      "display": "a",
+      "mnemonic": "张大嘴巴 a a a",
+      "tones": [
+        "ā",
+        "á",
+        "ǎ",
+        "à"
+      ],
+      "placeholder": true,
+      "tts": "啊",
+      "audio": "audio/pinyin/a.mp3",
+      "prompt": {
+        "tts": "撞破啊的大气球！张大嘴巴，啊，啊，啊！",
+        "audio": "audio/pinyin/a_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是啊哦！",
+        "audio": "audio/pinyin/a_self.mp3"
+      },
+      "toneAudio": [
+        {
+          "tone": 1,
+          "display": "ā",
+          "tts": "鸭",
+          "audio": "audio/pinyin/a1.mp3"
+        },
+        {
+          "tone": 2,
+          "display": "á",
+          "tts": "牙",
+          "audio": "audio/pinyin/a2.mp3"
+        },
+        {
+          "tone": 3,
+          "display": "ǎ",
+          "tts": "哑",
+          "audio": "audio/pinyin/a3.mp3"
+        },
+        {
+          "tone": 4,
+          "display": "à",
+          "tts": "亚",
+          "audio": "audio/pinyin/a4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "o",
+      "display": "o",
+      "mnemonic": "圆圆嘴巴 o o o",
+      "tones": [
+        "ō",
+        "ó",
+        "ǒ",
+        "ò"
+      ],
+      "placeholder": true,
+      "tts": "喔",
+      "audio": "audio/pinyin/o.mp3",
+      "prompt": {
+        "tts": "撞破喔的大气球！圆圆嘴巴，喔，喔，喔！",
+        "audio": "audio/pinyin/o_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是喔哦！",
+        "audio": "audio/pinyin/o_self.mp3"
+      },
+      "toneAudio": [
+        {
+          "tone": 1,
+          "display": "ō",
+          "tts": "窝",
+          "audio": "audio/pinyin/o1.mp3"
+        },
+        {
+          "tone": 2,
+          "display": "ó",
+          "tts": "哦",
+          "audio": "audio/pinyin/o2.mp3"
+        },
+        {
+          "tone": 3,
+          "display": "ǒ",
+          "tts": "我",
+          "audio": "audio/pinyin/o3.mp3"
+        },
+        {
+          "tone": 4,
+          "display": "ò",
+          "tts": "卧",
+          "audio": "audio/pinyin/o4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "display": "e",
+      "mnemonic": "扁扁嘴巴 e e e",
+      "tones": [
+        "ē",
+        "é",
+        "ě",
+        "è"
+      ],
+      "placeholder": true,
+      "tts": "鹅",
+      "audio": "audio/pinyin/e.mp3",
+      "prompt": {
+        "tts": "撞破鹅的大气球！扁扁嘴巴，鹅，鹅，鹅！",
+        "audio": "audio/pinyin/e_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是鹅哦！",
+        "audio": "audio/pinyin/e_self.mp3"
+      },
+      "toneAudio": [
+        {
+          "tone": 1,
+          "display": "ē",
+          "tts": "婀",
+          "audio": "audio/pinyin/e1.mp3"
+        },
+        {
+          "tone": 2,
+          "display": "é",
+          "tts": "鹅",
+          "audio": "audio/pinyin/e2.mp3"
+        },
+        {
+          "tone": 3,
+          "display": "ě",
+          "tts": "惹",
+          "audio": "audio/pinyin/e3.mp3"
+        },
+        {
+          "tone": 4,
+          "display": "è",
+          "tts": "饿",
+          "audio": "audio/pinyin/e4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "i",
+      "display": "i",
+      "mnemonic": "牙齿对齐 i i i",
+      "tones": [
+        "ī",
+        "í",
+        "ǐ",
+        "ì"
+      ],
+      "placeholder": true,
+      "tts": "衣",
+      "audio": "audio/pinyin/i.mp3",
+      "prompt": {
+        "tts": "撞破衣的大气球！牙齿对齐，衣，衣，衣！",
+        "audio": "audio/pinyin/i_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是衣哦！",
+        "audio": "audio/pinyin/i_self.mp3"
+      },
+      "toneAudio": [
+        {
+          "tone": 1,
+          "display": "ī",
+          "tts": "衣",
+          "audio": "audio/pinyin/i1.mp3"
+        },
+        {
+          "tone": 2,
+          "display": "í",
+          "tts": "姨",
+          "audio": "audio/pinyin/i2.mp3"
+        },
+        {
+          "tone": 3,
+          "display": "ǐ",
+          "tts": "椅",
+          "audio": "audio/pinyin/i3.mp3"
+        },
+        {
+          "tone": 4,
+          "display": "ì",
+          "tts": "亿",
+          "audio": "audio/pinyin/i4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "u",
+      "display": "u",
+      "mnemonic": "嘴巴突出 u u u",
+      "tones": [
+        "ū",
+        "ú",
+        "ǔ",
+        "ù"
+      ],
+      "placeholder": true,
+      "tts": "乌",
+      "audio": "audio/pinyin/u.mp3",
+      "prompt": {
+        "tts": "撞破乌的大气球！嘴巴突出，乌，乌，乌！",
+        "audio": "audio/pinyin/u_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是乌哦！",
+        "audio": "audio/pinyin/u_self.mp3"
+      },
+      "toneAudio": [
+        {
+          "tone": 1,
+          "display": "ū",
+          "tts": "乌",
+          "audio": "audio/pinyin/u1.mp3"
+        },
+        {
+          "tone": 2,
+          "display": "ú",
+          "tts": "无",
+          "audio": "audio/pinyin/u2.mp3"
+        },
+        {
+          "tone": 3,
+          "display": "ǔ",
+          "tts": "五",
+          "audio": "audio/pinyin/u3.mp3"
+        },
+        {
+          "tone": 4,
+          "display": "ù",
+          "tts": "雾",
+          "audio": "audio/pinyin/u4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "v",
+      "display": "ü",
+      "mnemonic": "小鱼吐泡 ü ü ü",
+      "tones": [
+        "ǖ",
+        "ǘ",
+        "ǚ",
+        "ǜ"
+      ],
+      "placeholder": true,
+      "tts": "迂",
+      "audio": "audio/pinyin/v.mp3",
+      "prompt": {
+        "tts": "撞破迂的大气球！小鱼吐泡，迂，迂，迂！",
+        "audio": "audio/pinyin/v_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是迂哦！",
+        "audio": "audio/pinyin/v_self.mp3"
+      },
+      "toneAudio": [
+        {
+          "tone": 1,
+          "display": "ǖ",
+          "tts": "迂",
+          "audio": "audio/pinyin/v1.mp3"
+        },
+        {
+          "tone": 2,
+          "display": "ǘ",
+          "tts": "鱼",
+          "audio": "audio/pinyin/v2.mp3"
+        },
+        {
+          "tone": 3,
+          "display": "ǚ",
+          "tts": "雨",
+          "audio": "audio/pinyin/v3.mp3"
+        },
+        {
+          "tone": 4,
+          "display": "ǜ",
+          "tts": "玉",
+          "audio": "audio/pinyin/v4.mp3"
+        }
+      ]
+    }
+  ],
+  "hanzi": [
+    {
+      "char": "火",
+      "emoji": "🔥",
+      "phrase": "大火的火",
+      "tts": "火！大火的火！",
+      "audio": "audio/hanzi/huo.mp3",
+      "prompt": {
+        "tts": "快用水枪，浇灭大火的火！",
+        "audio": "audio/hanzi/huo_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是大火的火哦！",
+        "audio": "audio/hanzi/huo_self.mp3"
+      },
+      "seek": {
+        "tts": "快去找大火的火吧！",
+        "audio": "audio/hanzi/huo_seek.mp3"
+      }
+    },
+    {
+      "char": "水",
+      "emoji": "💧",
+      "phrase": "河水的水",
+      "tts": "水！河水的水！",
+      "audio": "audio/hanzi/shui.mp3",
+      "prompt": {
+        "tts": "快用水枪，滋一滋河水的水！",
+        "audio": "audio/hanzi/shui_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是河水的水哦！",
+        "audio": "audio/hanzi/shui_self.mp3"
+      },
+      "seek": {
+        "tts": "快去找河水的水吧！",
+        "audio": "audio/hanzi/shui_seek.mp3"
+      }
+    },
+    {
+      "char": "山",
+      "emoji": "⛰️",
+      "phrase": "大山的山",
+      "tts": "山！大山的山！",
+      "audio": "audio/hanzi/shan.mp3",
+      "prompt": {
+        "tts": "快用水枪，滋一滋大山的山！",
+        "audio": "audio/hanzi/shan_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是大山的山哦！",
+        "audio": "audio/hanzi/shan_self.mp3"
+      },
+      "seek": {
+        "tts": "快去找大山的山吧！",
+        "audio": "audio/hanzi/shan_seek.mp3"
+      }
+    },
+    {
+      "char": "日",
+      "emoji": "☀️",
+      "phrase": "红日的日",
+      "tts": "日！红日的日！",
+      "audio": "audio/hanzi/ri.mp3",
+      "prompt": {
+        "tts": "快用水枪，滋一滋红日的日！",
+        "audio": "audio/hanzi/ri_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是红日的日哦！",
+        "audio": "audio/hanzi/ri_self.mp3"
+      },
+      "seek": {
+        "tts": "快去找红日的日吧！",
+        "audio": "audio/hanzi/ri_seek.mp3"
+      }
+    },
+    {
+      "char": "月",
+      "emoji": "🌙",
+      "phrase": "月亮的月",
+      "tts": "月！月亮的月！",
+      "audio": "audio/hanzi/yue.mp3",
+      "prompt": {
+        "tts": "快用水枪，滋一滋月亮的月！",
+        "audio": "audio/hanzi/yue_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是月亮的月哦！",
+        "audio": "audio/hanzi/yue_self.mp3"
+      },
+      "seek": {
+        "tts": "快去找月亮的月吧！",
+        "audio": "audio/hanzi/yue_seek.mp3"
+      }
+    },
+    {
+      "char": "木",
+      "emoji": "🌳",
+      "phrase": "树木的木",
+      "tts": "木！树木的木！",
+      "audio": "audio/hanzi/mu.mp3",
+      "prompt": {
+        "tts": "快用水枪，滋一滋树木的木！",
+        "audio": "audio/hanzi/mu_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是树木的木哦！",
+        "audio": "audio/hanzi/mu_self.mp3"
+      },
+      "seek": {
+        "tts": "快去找树木的木吧！",
+        "audio": "audio/hanzi/mu_seek.mp3"
+      }
+    },
+    {
+      "char": "鱼",
+      "emoji": "🐟",
+      "phrase": "小鱼的鱼",
+      "tts": "鱼！小鱼的鱼！",
+      "audio": "audio/hanzi/yu.mp3",
+      "prompt": {
+        "tts": "快用水枪，滋一滋小鱼的鱼！",
+        "audio": "audio/hanzi/yu_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是小鱼的鱼哦！",
+        "audio": "audio/hanzi/yu_self.mp3"
+      },
+      "seek": {
+        "tts": "快去找小鱼的鱼吧！",
+        "audio": "audio/hanzi/yu_seek.mp3"
+      }
+    },
+    {
+      "char": "猫",
+      "emoji": "🐱",
+      "phrase": "小猫的猫",
+      "tts": "猫！小猫的猫！",
+      "audio": "audio/hanzi/mao.mp3",
+      "prompt": {
+        "tts": "快用水枪，滋一滋小猫的猫！",
+        "audio": "audio/hanzi/mao_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是小猫的猫哦！",
+        "audio": "audio/hanzi/mao_self.mp3"
+      },
+      "seek": {
+        "tts": "快去找小猫的猫吧！",
+        "audio": "audio/hanzi/mao_seek.mp3"
+      }
+    },
+    {
+      "char": "大",
+      "emoji": "🐘",
+      "phrase": "大小的大",
+      "tts": "大！大小的大！",
+      "audio": "audio/hanzi/da.mp3",
+      "prompt": {
+        "tts": "快用水枪，滋一滋大小的大！",
+        "audio": "audio/hanzi/da_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是大小的大哦！",
+        "audio": "audio/hanzi/da_self.mp3"
+      },
+      "seek": {
+        "tts": "快去找大小的大吧！",
+        "audio": "audio/hanzi/da_seek.mp3"
+      }
+    },
+    {
+      "char": "小",
+      "emoji": "🐣",
+      "phrase": "大小的小",
+      "tts": "小！大小的小！",
+      "audio": "audio/hanzi/xiao.mp3",
+      "prompt": {
+        "tts": "快用水枪，滋一滋大小的小！",
+        "audio": "audio/hanzi/xiao_prompt.mp3"
+      },
+      "self": {
+        "tts": "我是大小的小哦！",
+        "audio": "audio/hanzi/xiao_self.mp3"
+      },
+      "seek": {
+        "tts": "快去找大小的小吧！",
+        "audio": "audio/hanzi/xiao_seek.mp3"
+      }
+    }
+  ]
+}
